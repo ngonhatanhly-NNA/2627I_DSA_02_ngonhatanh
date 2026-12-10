@@ -1,0 +1,11 @@
+Chứng minh rằng số bước so sánh mà mergesort dùng đến tăng dần đều (C(N+1) > C(N) với N > 0).
+
+Gọi C(N) là số phép so sánh tối đa mà thuật toán MergeSort cần dùng để sắp xếp N phần tử
+-> Cthuc đệ quy: C(N) = C(N/2) + C(N/2) + N - 1 (C(1) = 0)
+
+-> C2 = 1 -> c3 = 3
+Giar thiết quy nạp: C(N+1) - C(N) > 0
+C(N+1) = C({N+1}{2}) + C({N+1}{2}) + (N + 1) - 1
+C(N) = C({N}{2}) + C({N}{2}) + N - 1
+
+-> C(N + 1) - C(N) thỏa mãn lớn hơn 0 -> ĐPCm

@@ -1,0 +1,13 @@
+Phân tích thuật toán:
+
+Khi thêm điều kiện if (a[mid] <= a[mid+1]) return; trước khi gọi hàm merge()
+, thuật toán sẽ kiểm tra xem nửa trái và nửa phải đã nối tiếp nhau thành một mảng tăng dần hay chưa.
+
+Chứng minh chi phí tuyến tính:
+- Nếu đầu vào là một mảng đã được sắp xếp sẵn, thì sau khi chia đôi đệ quy, bất kỳ mảng con nào cũng giữ nguyên tính chất đã sắp xếp.
+- Do đó, tại mọi bước đệ quy, khi gọi hàm kiểm tra a[mid] <= a[mid+1], điều kiện này luôn luôn đúng. Thuật toán sẽ return ngay lập tức mà không bao giờ chạy vào hàm merge().
+- Lúc này, phép so sánh duy nhất được thực hiện là phép so sánh tại điều kiện a[mid] <= a[mid+1]. Phép so sánh này diễn ra đúng 1 lần tại mỗi nút không phải là lá (internal node) trên cây đệ quy.
+- Cây đệ quy của Mergesort chia mảng $N$ phần tử thành $N$ nút lá (các phần tử đơn lẻ). Một cây nhị phân có $N$ lá thì sẽ có chính xác $N - 1$ nút trong (internal nodes).
+-Vậy, tổng số phép so sánh thuật toán phải làm đúng bằng số nút trong của cây đệ quy, tức là $N - 1$.
+
+Kết luận: Số phép so sánh là $N - 1$, tương đương với độ phức tạp $O(N)$ – là thời gian tuyến tính.

@@ -1,0 +1,11 @@
+N = 39
+
+- Mergesort top-down:
+	39 -> 19, 20
+	19 -> 9, 10
+	9 -> 4, 5
+	4 -> 2, 2 -> so sánh và merge -> rồi quya lên 
+
+- Mergesort bottom-up:
+	size = 1 	
+	size = 2, 4, 8, 16, 32 
